@@ -1,0 +1,71 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base
+  title="Impressum | Heilmann Rufanlagen"
+  description="Impressum der Jens Heilmann e.K., Rufanlagen und Lichtrufsysteme, Graben-Neudorf."
+>
+  <section class="legal">
+    <div class="container legal-inner">
+      <h1>Impressum</h1>
+
+      <h2>Angaben gemäß § 5 DDG</h2>
+      <p>
+        Jens Heilmann e.K.<br />
+        Parkstrasse 4<br />
+        76676 Graben-Neudorf
+      </p>
+
+      <h2>Vertreten durch</h2>
+      <p>Inhaber: Jens Heilmann</p>
+
+      <h2>Kontakt</h2>
+      <p>
+        Telefon: +49 173 4466999<br />
+        E-Mail: rufanlagen@jens-heilmann.de
+      </p>
+
+      <h2>Registereintrag</h2>
+      <p>
+        Eintragung im Handelsregister.<br />
+        Registergericht: Amtsgericht Mannheim<br />
+        Registernummer: HRA 231696
+      </p>
+
+      <h2>Umsatzsteuer</h2>
+      <p>
+        Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:<br />
+        DE169423403
+      </p>
+
+      <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+      <p>
+        Jens Heilmann<br />
+        Parkstrasse 4<br />
+        76676 Graben-Neudorf
+      </p>
+
+      <h2>EU-Streitschlichtung</h2>
+      <p>
+        Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS)
+        bereit: <a href="https://ec.europa.eu/consumers/odr/" rel="noopener" target="_blank">https://ec.europa.eu/consumers/odr/</a>.<br />
+        Unsere E-Mail-Adresse finden Sie oben im Impressum.
+      </p>
+
+      <h2>Verbraucherstreitbeilegung / Universalschlichtungsstelle</h2>
+      <p>
+        Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer
+        Verbraucherschlichtungsstelle teilzunehmen.
+      </p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .legal { padding-block: clamp(3.5rem, 7vw, 6rem); }
+  .legal-inner { max-width: 760px; }
+  .legal h1 { font-size: clamp(2.1rem, 4vw, 3rem); margin-bottom: 2.5rem; }
+  .legal h2 { font-size: 1.2rem; margin-top: 2.2rem; margin-bottom: 0.7rem; }
+  .legal p { color: var(--ink-soft); line-height: 1.75; }
+  .legal a { color: var(--accent-deep); }
+</style>

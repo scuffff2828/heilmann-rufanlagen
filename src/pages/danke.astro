@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base
+  title="Nachricht gesendet | Heilmann Rufanlagen"
+  description="Ihre Nachricht an Jens Heilmann e.K. wurde erfolgreich gesendet."
+>
+  <section class="thanks">
+    <div class="container thanks-inner">
+      <h1>Ihre Nachricht ist angekommen.</h1>
+      <p>
+        Vielen Dank für Ihre Anfrage. Wir melden uns zeitnah bei Ihnen zurück.
+        Bei dringenden Störungen erreichen Sie uns am schnellsten telefonisch.
+      </p>
+      <div class="thanks-actions">
+        <a class="btn btn-primary" href="tel:+491734466999">+49 173 4466999 anrufen</a>
+        <a class="btn btn-ghost" href="/">Zurück zur Startseite</a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .thanks { padding-block: clamp(5rem, 12vw, 10rem); }
+  .thanks-inner { max-width: 640px; }
+  .thanks h1 { font-size: clamp(2.1rem, 4.5vw, 3.4rem); }
+  .thanks p {
+    margin-top: 1.4rem;
+    font-size: 1.1rem;
+    color: var(--ink-soft);
+    line-height: 1.7;
+  }
+  .thanks-actions {
+    margin-top: 2.2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+  }
+</style>
